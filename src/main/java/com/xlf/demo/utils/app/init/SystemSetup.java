@@ -1,4 +1,4 @@
-package com.xlf.demo.utils.init;
+package com.xlf.demo.utils.app.init;
 
 import com.xlf.utility.app.init.InitSystemStartupHandler;
 import org.springframework.stereotype.Component;
