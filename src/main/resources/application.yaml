@@ -1,0 +1,25 @@
+server:
+  port: 4399
+spring:
+  application:
+    name: general-util-test
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/beacon-sso
+    username: beacon-sso
+    password: beacon-sso
+  data:
+    redis:
+      url: redis://localhost:6379
+bamboo:
+  base:
+    datasource:
+      db-type: postgre_sql
+      page:
+        default-limit: 20
+        max-limit: 500
+    snowflake:
+      machine-id: 1
+      datacenter-id: 1
+      epoch: 1690214400000
+    system-name: ${spring.application.name}
